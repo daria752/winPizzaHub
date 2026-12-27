@@ -5,10 +5,7 @@ VisualStudioVersion = 18.11.12306.390 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "winPizzaHub", "winPizzaHub\winPizzaHub.csproj", "{3A909394-B2F7-4E0D-A6CB-06947A980E94}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{21684B53-FE8A-46B0-80EE-99A2FDAB6DBE}"
-	ProjectSection(SolutionItems) = preProject
-		readme.md = readme.md
-	EndProjectSection
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "", "", "{21684B53-FE8A-46B0-80EE-99A2FDAB6DBE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
