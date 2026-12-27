@@ -5,14 +5,9 @@ VisualStudioVersion = 18.11.12306.390 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "winPizzaHub", "winPizzaHub\winPizzaHub.csproj", "{3A909394-B2F7-4E0D-A6CB-06947A980E94}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{9C0356AF-FFB2-485B-B227-5D1CE7BDA143}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{21684B53-FE8A-46B0-80EE-99A2FDAB6DBE}"
 	ProjectSection(SolutionItems) = preProject
-		redme.md = redme.md
-	EndProjectSection
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "data", "data", "{7C5F47F0-085E-4026-9D4F-D21FA036E050}"
-	ProjectSection(SolutionItems) = preProject
-		data\pizza18.jpg = data\pizza18.jpg
+		readme.md = readme.md
 	EndProjectSection
 EndProject
 Global
